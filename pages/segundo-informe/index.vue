@@ -2,7 +2,7 @@
   <div class="relative h-screen w-full">
     <img src="/segundo-informe/fondo.png" alt="Fondo Informe" class="w-full h-full object-cover" />
     <div class="absolute inset-0 flex items-center justify-center">
-      <img src="/segundo-informe/logo.png" alt="Logo Segundo Informe" class="h-[80vh] w-auto max-w-[90vw] object-contain" />
+      <img src="/segundo-informe/logo-sombra.png" alt="Logo Segundo Informe" class="h-[80vh] w-auto max-w-[90vw] object-contain" />
     </div>
   </div>
   <div>
